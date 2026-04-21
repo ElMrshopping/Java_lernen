@@ -9,6 +9,5 @@ Dieses Repository dokumentiert meine Fortschritte beim eigenständigen Erlernen 
 ## 🛠 Tech Stack
 - **Sprache:** Java
 - **IDE:** Visual Studio Code
-- **Build-Tool:** Maven (falls verwendet)
 
-*Mein Ziel: Beherrschung der Java-Backend-Entwicklung und Einarbeitung in Spring Boot.*
+*Mein Ziel: Beherrschung der Grundlagen von Java.*
