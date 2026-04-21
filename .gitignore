@@ -1,9 +1,17 @@
 # Compiled class file
 *.class
 mypack/*.class
+
+#Verzeichnis
 Dossier
+
+#File Java
 SimpleSwingApp.java
+
+#.vscode Verzeichnis
 .vscode
+
+#.txt Files
 *.txt
 
 
