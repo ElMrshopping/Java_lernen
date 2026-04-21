@@ -1,5 +1,7 @@
 # Compiled class file
 *.class
+mypack/*.class
+
 
 # Log file
 *.log
